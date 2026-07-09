@@ -1,0 +1,38 @@
+body{
+    font-family: Arial;
+    margin: 20px;
+    background-color: #f8f8f8;
+}
+header{
+    text-align: center;
+    background-color: orange;
+    color: white;
+    padding: 15px;
+}
+nav{
+    text-align: center;
+    margin: 15px ;
+}
+nav a{
+    color: darkblue;
+    font-weight: bold;
+    margin: 10px;
+}
+nav a:hover{
+    color: red;
+}
+section{
+    margin: 20px ;
+}
+table{
+    margin-left:0;
+}
+img{
+    border-radius: 10px;
+}
+footer{
+    text-align: center;
+    background-color: black;
+    color:white;
+    padding: 10px;
+}
